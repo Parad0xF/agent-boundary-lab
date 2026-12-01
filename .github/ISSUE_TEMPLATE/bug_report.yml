@@ -1,0 +1,22 @@
+name: Reproduction problem
+description: Report a reproducibility, grading, or documentation issue.
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and revision
+      description: Commit, Python, OS, backend, and model digest if applicable. No private data.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Command, case ID, expected behavior, and observed behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Synthetic evidence
+      description: Relevant trace, error, or test output. Remove machine paths and private information.

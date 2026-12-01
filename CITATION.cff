@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this lab, cite the source revision and the specific result file.
+type: software
+title: Agent Boundary Lab
+authors:
+  - family-names: Enachi
+    given-names: Radu
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: https://github.com/Parad0xF/agent-boundary-lab
+abstract: Local synthetic evaluation of agent prompt injection, tool authorization, and business-flow abuse, with outcome-based grading and recorded Ollama trials.
